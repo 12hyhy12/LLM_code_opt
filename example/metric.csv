@@ -1,0 +1,16 @@
+Metric,Value
+Kernel Name,renderCUDA
+Arithmetic Intensity (FLOP/Byte),218.91
+Performance (TFLOP/s),2.21
+Warp cycles per issued instruction,12.96
+Theoretical occupancy (warps),100.00
+Achieved occupancy (%),97.95
+
+Stall Not Selected,4.84
+Stall Wait,2.71
+Stall Barrier,0.49
+Stall Short Scoreboard,0.98
+Stall Selected,1.00
+Stall Math Pipe Throttle,1.09
+
+Highest pipe utilization,ALU (56.6%)
